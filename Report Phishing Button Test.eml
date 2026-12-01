@@ -1,0 +1,293 @@
+Received: from PH0PR19MB5132.namprd19.prod.outlook.com (2603:10b6:510:90::17)
+ by DS4PPF8924B7827.namprd19.prod.outlook.com with HTTPS; Tue, 20 Oct 2026
+ 20:28:38 +0000
+Received: from BY3PR04CA0024.namprd04.prod.outlook.com (2603:10b6:a03:217::29)
+ by PH0PR19MB5132.namprd19.prod.outlook.com (2603:10b6:510:90::17) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.522.17; Tue, 20 Oct
+ 2026 20:28:34 +0000
+Received: from MWH0EPF000A6730.namprd04.prod.outlook.com
+ (2603:10b6:a03:217:cafe::7c) by BY3PR04CA0024.outlook.office365.com
+ (2603:10b6:a03:217::29) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.21.522.20 via Frontend Transport; Tue,
+ 20 Oct 2026 20:28:34 +0000
+Authentication-Results: mx.microsoft.com 1; spf=pass (sender IP is
+ 23.21.109.197) smtp.mailfrom=psm.knowbe4.com; dkim=pass (signature was
+ verified) header.d=ispservices.org;dmarc=fail action=none
+ header.from=auburn.edu;compauth=fail reason=601
+Received-SPF: Pass (protection.outlook.com: domain of psm.knowbe4.com
+ designates 23.21.109.197 as permitted sender)
+ receiver=protection.outlook.com; client-ip=23.21.109.197;
+ helo=psm.knowbe4.com; pr=C
+Received: from psm.knowbe4.com (23.21.109.197) by
+ MWH0EPF000A6730.mail.protection.outlook.com (10.167.249.22) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.546.15
+ via Frontend Transport; Tue, 20 Oct 2026 20:28:33 +0000
+Message-ID: <1d2d0d323.15552e9a1@psm.knowbe4.com>
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=simple/simple;
+ s=15dd344475d0f54a; d=ispservices.org; t=1792528113;
+  h=from; bh=UF899NOOttwesy0M8MOGCOnQHVlqQsQNXlD/INQO0Ww=;
+ b=mBm+08aOjRUOrBMX5vlNVk4Eajva0p+qDSBCS4/7WvuUD629/blI1EOJ8CdGfxDdRY/3Cr
+ WZNvzQ3a8GU0ANNwAFn4LWcFpdbe9q+cSlJUHvwaohDwAQlbLLV0l7LK03Ja4LnqWSW/JC
+ C9hWMhYj3kGYcmtG3M+MiHRCIlA2EOWc8b2hbyqZi+dyxFRgibd0PTCeSAt8t1W1ajF6F0
+ ExAkal6d9gzMkr8mWTvb/keexkdathDmX4x+RYDjSpGUvE9Be8lCAEu40Tkco7U7bOq8rr
+ vB4QV0hMIM+znpNCCuCiOJMWafKOy3iZJ9+z4HkwC0gAt90JNYwXvMl2vTCDng==
+Date: Tue, 20 Oct 2026 20:28:33 +0000
+From: Report Phishing <do-not-reply@auburn.edu>
+Reply-To: Report Phishing <do-not-reply@auburn.edu>
+To: <ezn0035@auburn.edu>
+Subject: Report Phishing Button Test
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+X-PHISH-CRID: 3229913702
+X-PHISHTEST: This is a phishing security test from KnowBe4 that has been
+ authorized by the recipient organization
+Return-Path: 1d2d0d323.15552e9a1@psm.knowbe4.com
+X-MS-Exchange-Organization-ExpirationStartTime: 20 Oct 2026 20:28:33.8543
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: ce51f0c6-f512-435d-8bc8-08df2ee8b678
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: ccb6deed-bd29-4b38-8979-d72780f62d3b:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: MWH0EPF000A6730:EE_|PH0PR19MB5132:EE_|DS4PPF8924B7827:EE_
+X-MS-Exchange-Organization-AuthSource: MWH0EPF000A6730.namprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-Office365-Filtering-Correlation-Id: ce51f0c6-f512-435d-8bc8-08df2ee8b678
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: -1
+X-Microsoft-Antispam: BCL:0;ARA:13230040|704160111799003|260918224100599003|260918215300599003|34002699019|27102699006|69100299015|7149299003|56012099006|5063699009|260925022911599003|260925021911599003|261009223027099003|260925021311599003|11063799006|16102099003|10067099003|18002099003|55112099003|19002099009|4133799003|4076899003|8096899003|13003099007|18906007;
+X-Forefront-Antispam-Report: CIP:23.21.109.197;CTRY:US;LANG:en;SCL:-1;SRV:;IPV:NLI;SFV:NSPM;H:psm.knowbe4.com;PTR:psm.knowbe4.com;CAT:NONE;SFS:(13230040)(704160111799003)(260918224100599003)(260918215300599003)(34002699019)(27102699006)(69100299015)(7149299003)(56012099006)(5063699009)(260925022911599003)(260925021911599003)(261009223027099003)(260925021311599003)(11063799006)(16102099003)(10067099003)(18002099003)(55112099003)(19002099009)(4133799003)(4076899003)(8096899003)(13003099007)(18906007);DIR:INB;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 20 Oct 2026 20:28:33.6632
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: ce51f0c6-f512-435d-8bc8-08df2ee8b678
+X-MS-Exchange-CrossTenant-Id: ccb6deed-bd29-4b38-8979-d72780f62d3b
+X-MS-Exchange-CrossTenant-AuthSource: MWH0EPF000A6730.namprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH0PR19MB5132
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.6338134
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0522.007
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(930201)(20251009284)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+	=?Windows-1252?Q?GTh6nT78qrJDUdwemnGzqP41jSd9Tjab/eIYup+C6H9/5x6EH4LkB5W+?=
+ =?Windows-1252?Q?kKeLBrvaAozuQXFNThYGTrkkAwCwq4wGzE9yF8zhFAG0gYL8DczBPghU?=
+ =?Windows-1252?Q?fGvU//w8TpPrpMWAl/0/78EJ7w780S0oKW3aaHZT+UNgfBSZsHy3I9PR?=
+ =?Windows-1252?Q?PQzLfIV2DnCo8OXfdSXlT/X9pQp1+yHITa7YJWb8NtfXSm8MjE8rH8lc?=
+ =?Windows-1252?Q?zlc1iuNGGvZSbxGaltN4cfnq0c1owpL9AJQenCepRcjuCy+gEGYrWStp?=
+ =?Windows-1252?Q?BlMImyEPe4J3N4fMCTxNwoeclNKtqfhB31Ar06Jce2mt8pqK+27e9pAB?=
+ =?Windows-1252?Q?5MFwljHi6rOywGv/2R9sXMGDV8yOdVNU7xzeD1xUwGFwLNXGZyg1IUzc?=
+ =?Windows-1252?Q?Z0adGBSvoZzJYpaV/hXfYj2ndoBw4ZSmAvufrl427kccsjzxQ+gnju3X?=
+ =?Windows-1252?Q?VMYSkHbtL2j4zUzaQT0uf4uF4eh/iPPJ0XWAFocFcFTki7BXQeugv2PN?=
+ =?Windows-1252?Q?urNmEoBvHb6WXxVoTUu9cQIX4rtrRpUXgRxYbfXeO8RooH67y/Az1+qz?=
+ =?Windows-1252?Q?dQ0RFTBrwUN9b6zT1Rbj6XS9eozVbfVGto261ejyhr6M6LZk5/R6oweC?=
+ =?Windows-1252?Q?qnOFD9N/mZyboZZQUmH/6qFgO9jwPss/+s9w6vWyXrMfc2N8kDqqqPPw?=
+ =?Windows-1252?Q?rLk2ommZpj5iriYh1lYjHh+52Hd+rjWdobjy0LmfVzsGmVZ54sVBMUiB?=
+ =?Windows-1252?Q?u2tF0JUpwiu2U07d8OoDYyyfpGgx6UndQFHvJjq83Tm8xtueyOfjy5GQ?=
+ =?Windows-1252?Q?5Hv3/3d/fewmsI00l2dRo07Vad72Pg5OjRbxlehmFu0UCFX77bt+h2Fv?=
+ =?Windows-1252?Q?S9jFwSdM6ZoLyx+ZGd+gNWQOeFLJedMLdUUVQAXSUvnYqnlu2IRb1TO7?=
+ =?Windows-1252?Q?oBP9smAYtGvo4JwpIRzI9VUWaWANQ/xifUWQ0PUEzmAaVD+Ih6Rmh8+4?=
+ =?Windows-1252?Q?l+0DAOAtvyEbNKoQVmNc8NN4WzyUrP/QwEU1ERx/eWZkAyyFSbfpr0Xs?=
+ =?Windows-1252?Q?1OM3DRYRhVw7dciJddnQq34h4N5lVRRvPnM0YxQUYiVtEVjWUjz/jtyH?=
+ =?Windows-1252?Q?LaFghO3lzw7Ma1MrQ4qPSHPti/wzr3n+ZD0nyfmsxiauXBWtzF9CnL4i?=
+ =?Windows-1252?Q?7pA/nkFTQrDwrYyshv2ZMkSbzd5lsv4llu/7LIczAIRZu30Vi//li0oq?=
+ =?Windows-1252?Q?zD8ASvIuutnnFs9SXHL5J9h6o8ElkKHtLj8dfXKw7SZzGn6FDOM/IRrC?=
+ =?Windows-1252?Q?F9h6hPy8V1+M68FZ8Fi/U3CgOLtP9t+SXzqxqAkE38eBWaOtEBiyPpEL?=
+ =?Windows-1252?Q?BrPTGYyryzJ0sRleOUbiGRPHP6CQsl4ptzNNdWXBlU3X/IJCTCErEEWY?=
+ =?Windows-1252?Q?T+B2LL24rpBFMsmcfhYRSyGmztQ9KvGMsiBtE3kNt19TwUoWAwvbfA3K?=
+ =?Windows-1252?Q?0Trk/ZmRCsaJY32GNbQQVu3i2qgltjLGSWMZQ2WjJoOBMtDSm8KnGOAQ?=
+ =?Windows-1252?Q?BDMa3ZZxgvjW8qfatoyV8oAtLWIiC2CTedDSLxm6tMzEKH5bUY1/I1p+?=
+ =?Windows-1252?Q?bpxr7JGStUHch1xao3kpxP5bktee8UfmMrKVtKEGNIH+pFf9A8dAn2B1?=
+ =?Windows-1252?Q?ne5QWi4YjydspZGYFADfKnhIXNns9qg/6msmwcxQVOfEn5v9zaPv7dJb?=
+ =?Windows-1252?Q?rJrbYac15XJtp6jnMljfzxBJIPM85yf1VkbRXQ7hCnkQlkCLKbCpk95+?=
+ =?Windows-1252?Q?1k8zLezmbggFCXea4foBXq3Xk9J4GaoDzq0Zu6+VQoS1finr3ZxKVOl2?=
+ =?Windows-1252?Q?GUqt3eU2vHR05QHAh7PYOU1l2ekgiFX+9LxpvcEzg5q9/Re8+dOUoJau?=
+ =?Windows-1252?Q?0PShBNWUnGgjvw0uHS7R+0//7oDTIs/kC3Okp1hR9kUevoGE7q8hvr+n?=
+ =?Windows-1252?Q?ZZfXQCem159ytZtys/DeaBcDgMZrRiJCsMyxznBjkBWvKzaWzm3w3XRq?=
+ =?Windows-1252?Q?g+UdnrqudCh9hb09/rmZmaOYxALQ6q9txAZajnxTxmo1EApeIwMHhlY2?=
+ =?Windows-1252?Q?QYVREHBw8huGRwN1tUpsRKrf0R9rFUWzqrXB1B0pWyi5GBCZ3eG3/j+8?=
+ =?Windows-1252?Q?A/Tj/4GEDBTf2304/pFVwM8stpJzPd5RASfK09lTi6opyxeOfCl8Wsbt?=
+ =?Windows-1252?Q?NRo+lafYth/g+9MEhYoxYrpwL5ea7cmG/OuhOIywSI3c7lS6BD6i2y7I?=
+ =?Windows-1252?Q?I2lbPxmDj/5UJkbMTnJqnrLda7tdO8BJ7HG+4hY57X2PLAwhZiqSGmzY?=
+ =?Windows-1252?Q?836KlHl4fz0tvBGmfalJd1lavPZvfEVIa8pTVsu6s0ySOc//p+SkFi8K?=
+ =?Windows-1252?Q?LFkq9qMSKInZlvEHnReNl5k31DFQNbnNaTZUz4+mro1PE2makl+QQTEg?=
+ =?Windows-1252?Q?2bXDndrSMKbWNw4jcy+RLbf81w1TKSMfL6TX+BiYSJeI3iiocDU0p4F/?=
+ =?Windows-1252?Q?4D6Fs3dGGsNRNGkgFGmxcjn3+NtaDkHCJ1NonLCoQGDxtyX7Afw/GBcW?=
+ =?Windows-1252?Q?s/AtG5aFjTICXwyd2ts4Zdm+QIXZ4ViiIc9+ZOgBlh8ni9FKdvlQ7xKl?=
+ =?Windows-1252?Q?uzvz+Za30XWBmQomx/DzetsXr5Ma9sOSknpm57CFWDRrzc3ldLRfoQMZ?=
+ =?Windows-1252?Q?VkdsvVCwv+KWYE4F+6eAv4TfhTo44NN9JIGp6b0aSHY122s9O8emEnYl?=
+ =?Windows-1252?Q?SMD1UJ4o4XkP+jIgpNdu1S1N5AS55NOkEt1MqhJUCUUKRiQDtV9MZyp3?=
+ =?Windows-1252?Q?uo03pb+i4K3fFc+jz7RUWn46RFoSm2hievjg3aCbEcDWEHKGM5qrCRNT?=
+ =?Windows-1252?Q?FSCOqG3RxYhXTk+comB1qJse2/yqqXQmUl6t9lgayHt6myqgXHUH0D2h?=
+ =?Windows-1252?Q?VMkG6NF/KrXejfwCCBTNniW8U8nv399q4bulujX8qHJaFPDGFCAvZA+k?=
+ =?Windows-1252?Q?GFoK/dINhS32Oelxl4KLDec7YIWJRTkxpjHXIddF4+MStzgtme12smrD?=
+ =?Windows-1252?Q?A/rbkuJKkPdz2xeaVHLpBVCQjNt7GnkCfbDOID12hwzJRdiUqf1VpqB2?=
+ =?Windows-1252?Q?4+F/cz6cNtTM2WRp7gMD/hAbndbEEJ/fi9bdmkt40Jb5skVIAK5bBbOT?=
+ =?Windows-1252?Q?fziSQi3lx/dWKTN3ClJz9Y5X6NZ1hG7OSSWUfs5dLWkMGPywcUqpjwQD?=
+ =?Windows-1252?Q?3abuj9Xxf7mpebNIcxEwtCi16kmA0aCuozao61TbtzGEDkkKpkp9++sU?=
+ =?Windows-1252?Q?EHOxaSawRs+tYe6wEErHcOZ/zzg/doa751g5Mgw03/Zbh+fSnRDUeQlj?=
+ =?Windows-1252?Q?OZcnUTMVSxap10/K1jP+vZy8ErBJ/l+XWB81DSYBPN0oGWXzrFojeOAB?=
+ =?Windows-1252?Q?8nm+/WxumiqITta+inqHO2jbU5BqxwE6DTeXUecqN7A536zmV9Cas3F5?=
+ =?Windows-1252?Q?8Kqvwnnr8V2Mpp4oKuLQYwJH95cSxya24/jng4ameVmHYuMDNJdX7c8w?=
+ =?Windows-1252?Q?yJ/50nXHpimCPXavw2fYa9Isq2Pftv8HRdDcTe5JAKzkgKT/JcnrbrC9?=
+ =?Windows-1252?Q?pMSZuYQTCuiMecXideB4JzgCT6DTwOJUxQtEiwplF9/nl4XzQlR1TC2c?=
+ =?Windows-1252?Q?nlFidvwMJCa9y9iRZpLRKFE30yDEI91OXOsiaUkJc2Xx+kM8RmCpYtjW?=
+ =?Windows-1252?Q?uuJeFxIkRveBAmJkBemYj3bsPbiNNNOXNNd8jEORgbKhEumy/+tf8ujU?=
+ =?Windows-1252?Q?tFKUxs5OGPE9R70Cs/qR5pCt3PnvP8lyLgHY1+zQMdrqTU7d2OAcjVDn?=
+ =?Windows-1252?Q?yk3YuhlT2u2nZHL0ObCuGVjQf8JeaFnRQitcc7TkD3VX3pthA3gMEP80?=
+ =?Windows-1252?Q?+oypjGg4?=
+MIME-Version: 1.0
+
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><p=
+><span style=3D"font-family:Arial,Helvetica,sans-serif">Hi Enrique,</span><=
+/p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">This email is fro=
+m Auburn University - AL=E2=80=99s security awareness training provider, Kn=
+owBe4. We=E2=80=99re here to help you be as prepared as possible for any ph=
+ishing attacks, and that includes making sure you are using your Report Phi=
+shing Button (the preferred method to report a phishing email). Go ahead an=
+d use Report Phishing on&nbsp;this email so we know everything is working p=
+roperly on your end.</span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">In&nbsp;Outlook, =
+the &quot;Report Message&quot; button is found on the top selection bar (us=
+ing the Classic Ribbon layout). Click &quot;<strong>Report Message</strong>=
+&quot; and click &quot;<strong>Phishing</strong>&quot; to report an email m=
+essage as phishing. If you are unable to use the Report Phishing button for=
+ any reason, you may also forward the email to phishing@auburn.edu.<br>
+<br>
+For more information, refer to this article located in OIT's Knowledge Base=
+:&nbsp;<a href=3D"https://nam11.safelinks.protection.outlook.com/?url=3Dhtt=
+ps%3A%2F%2Fname10-safelinks-protection-outlook-com-url-atp-redirect.interna=
+lportal.net%2FXcGJJQ2ZlaExLTDAvSG5XT3JmbHdySXN5SmlDcU5sRDQ5WUc0SzlIM0pITFNT=
+bTdGMXQ4bWtKUzZhdUduYW5qZTBaT1dyWSt1d2N0S01YdzEzaTVIODNyNGJNakNib2g2c0pscnJ=
+peGhGTUM0dDR5bzlWeXlJb3dhWjkzNkUzQkJJMUU2RWR0WnloL0NLa0kraTljZzdzSVdpL1ZKSj=
+E1Mkk5WXVrMUkzOVd2aVJUaWM2QS9uU2k3ZFVpNE5kdTdYUHVQZC9PdnVFYUFKaGVGZnJJbE12c=
+3pGLS11RG5EQUtTeTViczhrQ0FlLS1LM0dDczBRVWhGM3prV2dFZWtVNkR3PT0%3D%3Fcid%3D3=
+229913702&amp;data=3D05%7C02%7Cezn0035%40auburn.edu%7Cce51f0c6f512435d8bc80=
+8df2ee8b678%7Cccb6deedbd294b388979d72780f62d3b%7C0%7C0%7C639281249184657634=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C48000%7C%7C%7C&amp;sdata=3D7Uw=
+IQCv1MoO%2F63WM%2BZqYj4dVn7q8t30jp9Vd8tshjAc%3D&amp;reserved=3D0" originals=
+rc=3D"https://name10-safelinks-protection-outlook-com-url-atp-redirect.inte=
+rnalportal.net/XcGJJQ2ZlaExLTDAvSG5XT3JmbHdySXN5SmlDcU5sRDQ5WUc0SzlIM0pITFN=
+TbTdGMXQ4bWtKUzZhdUduYW5qZTBaT1dyWSt1d2N0S01YdzEzaTVIODNyNGJNakNib2g2c0pscn=
+JpeGhGTUM0dDR5bzlWeXlJb3dhWjkzNkUzQkJJMUU2RWR0WnloL0NLa0kraTljZzdzSVdpL1ZKS=
+jE1Mkk5WXVrMUkzOVd2aVJUaWM2QS9uU2k3ZFVpNE5kdTdYUHVQZC9PdnVFYUFKaGVGZnJJbE12=
+c3pGLS11RG5EQUtTeTViczhrQ0FlLS1LM0dDczBRVWhGM3prV2dFZWtVNkR3PT0=3D?cid=3D32=
+29913702" style=3D"height:0;opacity:0;pointer-events:none;width:0;"> </a><a=
+ href=3D"https://nam11.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%=
+2Fname10-safelinks-protection-outlook-com-url-atp-redirect.internalportal.n=
+et%2FXYTlCWGE2MTU1YktISk9ydzQyRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQV=
+E9jaERKMzNlTmxmSFp6RW5EMEtnTlZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtF=
+RmVaWklmUjdDbE8yQmtHVFNnSDFQWEwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx=
+0MW9lWTFUOWZnTVRLL3hwTnpKYnRZTmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUz=
+loZ1hGbS0tSjNMZ1lWTW85WjUzMmFFbVFoLzVOQT09%3Fcid%3D3229913702&amp;data=3D05=
+%7C02%7Cezn0035%40auburn.edu%7Cce51f0c6f512435d8bc808df2ee8b678%7Cccb6deedb=
+d294b388979d72780f62d3b%7C0%7C0%7C639281249184695613%7CUnknown%7CTWFpbGZsb3=
+d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpb=
+CIsIldUIjoyfQ%3D%3D%7C48000%7C%7C%7C&amp;sdata=3D7X9DDjAG4VQuvdsvHU24pb6%2B=
+qFdckfjQlz3IPxMpmlM%3D&amp;reserved=3D0" originalsrc=3D"https://name10-safe=
+links-protection-outlook-com-url-atp-redirect.internalportal.net/XYTlCWGE2M=
+TU1YktISk9ydzQyRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQVE9jaERKMzNlTmxm=
+SFp6RW5EMEtnTlZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtFRmVaWklmUjdDbE8=
+yQmtHVFNnSDFQWEwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx0MW9lWTFUOWZnTV=
+RLL3hwTnpKYnRZTmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUzloZ1hGbS0tSjNMZ=
+1lWTW85WjUzMmFFbVFoLzVOQT09?cid=3D3229913702" target=3D"_blank">https://aub=
+.ie/reportphishing</a><br>
+To view additional phishing examples, visit the PhishTank: <a href=3D"https=
+://nam11.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Fname10-safel=
+inks-protection-outlook-com-url-atp-redirect.internalportal.net%2FXYTlCWGE2=
+MTU1YktISk9ydzQyRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQVE9jaERKMzNlTmx=
+mSFp6RW5EMEtnTlZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtFRmVaWklmUjdDbE=
+8yQmtHVFNnSDFQWEwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx0MW9lWTFUOWZnT=
+VRLL3hwTnpKYnRZTmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUzloZ1hGbS0tSjNM=
+Z1lWTW85WjUzMmFFbVFoLzVOQT09%3Fcid%3D3229913702&amp;data=3D05%7C02%7Cezn003=
+5%40auburn.edu%7Cce51f0c6f512435d8bc808df2ee8b678%7Cccb6deedbd294b388979d72=
+780f62d3b%7C0%7C0%7C639281249184719433%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1h=
+cGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%=
+3D%3D%7C48000%7C%7C%7C&amp;sdata=3DwFuuwbwFIfoxG5uCHjbspCU8lemBKrHlaM%2Bnwh=
+Qx7vA%3D&amp;reserved=3D0" originalsrc=3D"https://name10-safelinks-protecti=
+on-outlook-com-url-atp-redirect.internalportal.net/XYTlCWGE2MTU1YktISk9ydzQ=
+yRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQVE9jaERKMzNlTmxmSFp6RW5EMEtnTl=
+ZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtFRmVaWklmUjdDbE8yQmtHVFNnSDFQW=
+EwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx0MW9lWTFUOWZnTVRLL3hwTnpKYnRZ=
+TmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUzloZ1hGbS0tSjNMZ1lWTW85WjUzMmF=
+FbVFoLzVOQT09?cid=3D3229913702" target=3D"_blank">https://aubu.ie/phishtank=
+</a><br>
+<br>
+To raise awareness of common phishing emails, you will find an example of a=
+ real phishing attempt below.&nbsp;<br>
+<br>
+################# PHISHING EMAIL ###################</span><br>
+<style type=3D"text/css">a {
+    text-decoration: none;
+    color: #464feb;
+}
+tr th, tr td {
+    border: 1px solid #e6e6e6;
+}
+tr th {
+    background-color: #f5f5f5;
+}
+</style>
+</p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif"><strong>Subject:<=
+/strong> Enrico Viero shared &quot;Auburn University Sent You A Secured Mes=
+sage_Sign Completed Document&quot; with you</span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">From: no-reply@sh=
+arepointonline.com</span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">Enrico Viero invi=
+ted you to view a file.</span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">Here's the docume=
+nt that Enrico Viero shared with you.<a class=3D"plink" href=3D"https://nam=
+11.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Fname10-safelinks-p=
+rotection-outlook-com-url-atp-redirect.internalportal.net%2FXYTlCWGE2MTU1Yk=
+tISk9ydzQyRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQVE9jaERKMzNlTmxmSFp6R=
+W5EMEtnTlZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtFRmVaWklmUjdDbE8yQmtH=
+VFNnSDFQWEwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx0MW9lWTFUOWZnTVRLL3h=
+wTnpKYnRZTmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUzloZ1hGbS0tSjNMZ1lWTW=
+85WjUzMmFFbVFoLzVOQT09%3Fcid%3D3229913702&amp;data=3D05%7C02%7Cezn0035%40au=
+burn.edu%7Cce51f0c6f512435d8bc808df2ee8b678%7Cccb6deedbd294b388979d72780f62=
+d3b%7C0%7C0%7C639281249184741930%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOn=
+RydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%=
+7C48000%7C%7C%7C&amp;sdata=3DIlY%2BZ8CQ0nA%2F4%2BVaB8E9mk%2BizTkDodCwU5AMqw=
+W2oFk%3D&amp;reserved=3D0" originalsrc=3D"https://name10-safelinks-protecti=
+on-outlook-com-url-atp-redirect.internalportal.net/XYTlCWGE2MTU1YktISk9ydzQ=
+yRjJTY25zek9PM28zV1hqaG5nYnhDOHg5VFZGMUZGRVBQVE9jaERKMzNlTmxmSFp6RW5EMEtnTl=
+ZSN3gwQTZHTjBsUVY5clc2T1lobjk2Wmd1a1BpQk5SYUtFRmVaWklmUjdDbE8yQmtHVFNnSDFQW=
+EwrZ1VDY0FxR2ZTcUlVSHloOEZ1SXdzZERNZXBWYXJpZGx0MW9lWTFUOWZnTVRLL3hwTnpKYnRZ=
+TmNNSUhwSUZrSkkvcXB2ajIvZllSVC0tNEEvdlRJU0ZwUzloZ1hGbS0tSjNMZ1lWTW85WjUzMmF=
+FbVFoLzVOQT09?cid=3D3229913702" target=3D"_blank">https://name10-safelinks-=
+protection-outlook-com-url-atp-redirect.internalportal.net/XZlBaN21BRTROQ1l=
+4ZUdsRjhzcmw0L0N6d1dKN3lpV21RZDRQc1ByR1FnQWdCQWhZUGh2ai8zQTAvcW5jTElidXYrdU=
+9tQVlJTnlxZk1PSkFESnJCNHpMSU81QXdaQjhWRStNLy8rNmdJZTJkOE9XSVh2S2JiNHNBVjBCd=
+WVlYUxtS2RFZDZvektiVFNobXc4djYvOUNWVmNweHMvS0p5cDZzQ1UyVTM2UE9kbUxacjdYQ0R0=
+YW5VeklyNXMySUJEazNXSVJINE90dkdaU1NJbi0tTHhxVkhUanh2VytEZko1Ny0tRzVQdjVwNjR=
+Gc3dCSUFDb09DY01FUT09?cid=3D3229913702</a></span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif"><strong>Auburn Un=
+iversity Sent You A Secured Message_Sign Completed Document</strong></span>=
+</p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">This invite will =
+only work for you and people with existing access.</span></p>
+
+<p><span style=3D"font-family:Arial,Helvetica,sans-serif">This email is gen=
+erated through Universit=C3=A0 degli Studi di Padova's use of Microsoft 365=
+ and may contain content that is controlled by Universit=C3=A0 degli Studi =
+di Padova.</span></p>
+<img src=3D"https://name10-safelinks-protection-outlook-com-url-atp-redirec=
+t.internalportal.net/XVjdlMnFEQUFKbm1pUTlBT3h5UldHZW15dnRJMzNoZTVSTmhja3NIV=
+HNPVk5RZ0JRMGZ2K2lZSlVKTkFudk1RNnZ3TUpLUkZiRTQ3amY5UEFmVkZKaUlpWExCZHJWOTZR=
+MXNTOXNucmRlUkF0QVlrZlp3PT0tLXpudGtodDdoTEJ6THczUXMtLTBYK0hITS9pbGpsQXJ6TjQ=
+0YnZMM1E9PQ=3D=3D?cid=3D3229913702" width=3D"0" height=3D"0">=
