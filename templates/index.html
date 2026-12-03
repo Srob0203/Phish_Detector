@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Phishing Email Detector</h1>
+
+    <p>Paste an email below to analyze it.</p>
+
+    <textarea id="emailInput" placeholder="Paste raw email contents here (.eml files only)..."></textarea>
+
+    <button onclick="analyzeEmail()">Analyze Email</button>
+
+    <div id="results"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

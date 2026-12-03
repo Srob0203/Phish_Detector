@@ -4,13 +4,22 @@
 import re
 
 def check_return_path(email_text):
-    print("EMAIL LENGTH:", len(email_text))
     return_path = None
     address_path = None
-    return_path_match = re.search(r'@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})', email_text["Return-Path"])
-    if return_path_match:
-        return_path = return_path_match.group()
 
+    return_path_header = email_text.get("Return-Path")
+
+    if return_path_header:
+        return_path_match = re.search(
+        r'@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})',
+        return_path_header
+        )
+
+        if return_path_match:
+            return_path = return_path_match.group()
+    else:
+        return_path = None
+        return "NO RETURN PATH"
     address_match = re.search(r'@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})', email_text["From"])
     
     address_path=get_root_domain(address_match.group()) if address_match else None
@@ -20,6 +29,8 @@ def check_return_path(email_text):
     print("RETURN PATH:", return_path)
     #if address_match:
         #address_path = address_match.group()
+    
+
     if return_path and address_path and return_path == address_path:
         return "OK"
     else:

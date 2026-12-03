@@ -1,0 +1,268 @@
+Delivered-To: simonesays3@gmail.com
+Received: by 2002:adf:e9ca:0:b0:4a4:958e:5def with SMTP id l10csp1498740wrn;
+        Fri, 20 Nov 2026 12:05:12 -0800 (PST)
+X-Received: by 2002:a05:6a21:9d95:b0:3f9:f95a:7415 with SMTP id adf61e73a8af0-4014e45d163mr3871776637.63.1795205112222;
+        Fri, 20 Nov 2026 12:05:12 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1795205112; cv=none;
+        d=google.com; s=arc-20260327;
+        b=c2Xy1VBHCW0gqa7qw306S0OztrQPQwqsZoGb1Jn4jrz+/1tTsj7zEjsba6MKtvsYQH
+         rHG/0PKbAcvzd43zcsyrySLmqyUk3fJFJoncOlVsfsvDzbZ9S3vE3P48F1UkTSC2gpwy
+         ABKLosVI8HqCt6WN41pbamkoIykLbJqjY5MinzV0q/1osj0jOMp40AVdodYFR8XiBJ2u
+         IMe6fJTSYE2+bDeXm1wtJQJWQeLJ1+uX61wlnyyHxBJTYXLB+1/egrKdMMYe5qltmCXD
+         y8nFxFYN5LcCgUioAhQsLApSliQLeiiXBMAsWaj848i49O7LW8ceI9ZC7WJPR1N2Xt7V
+         0vKQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:mime-version:message-id:from:feedback-id:date
+         :dkim-signature:dkim-signature;
+        bh=cgExPH1G/ky3E0tkbT6Fx/h9P3ZpEQ8FxV/GVEP8MOU=;
+        fh=p85wm+2HcfQFMj+5Fp0OoqblSIQ69XsfLa4vkSFs+T4=;
+        b=nWYrGSxXGr8ztyrHP+goE5QLCMbpUr4+y89EyT5fA8uA+6hwdHQKpU1fhfvDKUEsAX
+         MkiB1KPP1F130YeF67fYDRIw3qRlOaL9ShevL23BtOAQRMBnkdqpb722ycY6k284o4GZ
+         8g7dyU6Gcsy7yhNMnBeZR5LfveQjWls11rMW2e4YYzheNI+Yx2ffN/BviTJN5la26R3Z
+         82/fr4wMbuoK5WAIFiPg33bIePmRQF7Tk72z+64U1WgWfaOTTMFf1rG65Hp2jT3+jaRu
+         Mv8FbYyJR1VJKBtgfbVo/kIoLPk+cVwc86pCubUfu1EO6ASgxhi3LiKrJfifnHSmbC6d
+         QJvg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@trello.com header.s=gwxw2oh25vuoz2itxl46xjgunbczibvl header.b=BtWVzBA8;
+       dkim=pass header.i=@amazonses.com header.s=hsbnp7p3ensaochzwyq5wwmceodymuwv header.b=3PtTf2QO;
+       spf=pass (google.com: domain of 010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com designates 76.223.147.234 as permitted sender) smtp.mailfrom=010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com;
+       dmarc=pass (p=REJECT sp=QUARANTINE dis=NONE) header.from=trello.com
+Return-Path: <010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com>
+Received: from c147-234.smtp-out.us-west-2.amazonses.com (c147-234.smtp-out.us-west-2.amazonses.com. [76.223.147.234])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-8c874fae870si8450588b3a.257.2026.11.20.12.05.11
+        for <simonesays3@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 20 Nov 2026 12:05:12 -0800 (PST)
+Received-SPF: pass (google.com: domain of 010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com designates 76.223.147.234 as permitted sender) client-ip=76.223.147.234;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@trello.com header.s=gwxw2oh25vuoz2itxl46xjgunbczibvl header.b=BtWVzBA8;
+       dkim=pass header.i=@amazonses.com header.s=hsbnp7p3ensaochzwyq5wwmceodymuwv header.b=3PtTf2QO;
+       spf=pass (google.com: domain of 010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com designates 76.223.147.234 as permitted sender) smtp.mailfrom=010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@atlassian-bounces.trello.com;
+       dmarc=pass (p=REJECT sp=QUARANTINE dis=NONE) header.from=trello.com
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=gwxw2oh25vuoz2itxl46xjgunbczibvl; d=trello.com; t=1795205111;
+	h=Content-Type:Date:From:Message-Id:Mime-Version:Subject:To;
+	bh=cgExPH1G/ky3E0tkbT6Fx/h9P3ZpEQ8FxV/GVEP8MOU=;
+	b=BtWVzBA8RDbQbC1gXloweOLlfk5pG2cX31XuHqsoBROWZ/r1SDHTjN7hq1I23Lek
+	pFdnCVkQ9p64b0KDa5+mZVvLC3UV0U0BSLzVXo6kwNnxByrjHvrkV5eNEx9kkuo2uNd
+	4pMjAO0cqBS31AU+3CEaQQvAS0HRT09wELrSpa28/7Jhed3LFtpRRwBPa1L8Ll7ybIl
+	bNc810eMSe6x94q+QK3zjBaLu/hkg9N3E1UPFxpmjQcol3noGjz6lnKawloTDIuNYN2
+	4jq1GVWAMenq1NPRuj2RLNaLTMF2+r3jm6xbrJ69EllY9xbtjAOCFWUnBNYYr/HM5pe
+	USlUSU4Dlw==
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=hsbnp7p3ensaochzwyq5wwmceodymuwv; d=amazonses.com; t=1795205111;
+	h=Content-Type:Date:Feedback-Id:From:Message-Id:Mime-Version:Subject:To;
+	bh=cgExPH1G/ky3E0tkbT6Fx/h9P3ZpEQ8FxV/GVEP8MOU=;
+	b=3PtTf2QOeRep1GDi8zOzIRPOXGg9mOy2c3FDZb1y0YvtVrY4wxOPEhkFumeOnSVt
+	SKbcpIn4nh1G8prplUTpKEUN+qIjfITLt1VZFbc2psy9QpZrcbGLZx7nsUrdCYtxKbx
+	p8bOEu1zrsOCtSGefYnq8sIg4SLjte4QYEoFfUgg=
+Content-Type: multipart/alternative;
+ boundary=enmime-6bad4f2b-0df2-4f32-af13-d20142ed0a09
+Date: Fri, 20 Nov 2026 20:05:11 +0000
+Feedback-Id: ip.74ef22ed:la.trello.PO-trello-electric-invite-board-modernized-pp:1.us-west-2.u9hdoCrnwzQL898efjSTx45gSzOWeGOryLqifXjQ7UQ=:AmazonSES
+From: Elijah Standard <invitation-do-not-reply@trello.com>
+Message-ID: <010101a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000@us-west-2.amazonses.com>
+Mime-Version: 1.0
+Subject: Elijah Standard invited you to their board ML project 2
+To: Clevver Foxx <simonesays3@gmail.com>
+X-Atl-Po-Messageinstanceid: 1f2fa4c2db64fcdaefc895a40994f157271acaa9abe906055b06cb2ec4d1bbb9_prod-east
+X-Atl-Po-Team: ari:cloud:identity::team/877ac47c-4638-4be6-93b9-d20c5c123f28
+X-Atl-Po-Triggerid: ari:cloud:post-office::trigger/trello-electric-invite-board-modernized-pp/07bc7952-42e3-421e-a577-7b8a76704c95
+X-Atlassian-Mail-Message-Id: <aa9cc763-391f-4df4-b90e-7a2e4b217df4@trello.com>
+X-Atlassian-Mail-Transaction-Id: aa9cc763-391f-4df4-b90e-7a2e4b217df4
+X-SES-Outgoing: 2026.11.20-76.223.147.234
+
+--enmime-6bad4f2b-0df2-4f32-af13-d20142ed0a09
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+
+Trello logo
+[https://trello.com/images/logo-new-sm-2x.png]https://track.atlassian.com/t=
+racking/f83b2685-44b6-48ff-b99b-e95b2fb0b989?m=3DeyJhbGciOiJIUzI1NiIsInR5cC=
+I6IkpXVCJ9.eyJ0cmlnZ2VySWQiOiJhcmk6Y2xvdWQ6cG9zdC1vZmZpY2U6OnRyaWdnZXIvdHJl=
+bGxvLWVsZWN0cmljLWludml0ZS1ib2FyZC1tb2Rlcm5pemVkLXBwLzA3YmM3OTUyLTQyZTMtNDI=
+xZS1hNTc3LTdiOGE3NjcwNGM5NSIsIm1lc3NhZ2VUZW1wbGF0ZUlkIjoidHJlbGxvLWVsZWN0cm=
+ljLWludml0ZS1ib2FyZC1tb2Rlcm5pemVkLXBwIiwicmVjaXBpZW50Ijp7InR5cGUiOiJBY2Nvd=
+W50SWQiLCJ1c2VyQXJpIjoiYXJpOmNsb3VkOmlkZW50aXR5Ojp1c2VyLzcxMjAyMDo4NTgxZjRl=
+My0zMGFmLTRjZjEtYThmZS0xZTllM2JlZTVkMzcifSwiZW50aXR5Ijp7ImNvbnRhaW5lcklkIjo=
+iYXJpOmNsb3VkOnRyZWxsbzo6Ym9hcmQvd29ya3NwYWNlLzY1MWFmOWQxMWUwYmJjMDg3MjU5ZD=
+VhZS82YjAwYTc5YzJkNjcyZDJkZjVmMjkyYWEiLCJ3b3Jrc3BhY2VJZCI6ImFyaTpjbG91ZDp0c=
+mVsbG86OndvcmtzcGFjZS82NTFhZjlkMTFlMGJiYzA4NzI1OWQ1YWUifSwiaWF0IjoxNzk1MjA1=
+MTExfQ.pgLMkOGXh_yxjr6N-r2JZ3PhjUjdqP8jARRirjKXv0g&j=3D1
+
+
+ELIJAH STANDARD, EZS0109@AUBURN.EDU INVITED YOU TO THEIR BOARD ML PROJECT 2
+
+Join them on Trello to capture, organize, and tackle your to-dos from anywh=
+ere.
+
+Go to board
+[https://trello.com/confirm?confirmationToken=3D&idMember=3D6863ee045f48faa=
+db78f3baa&returnUrl=3D%2Fb%2Fc6fqK28T%2Fml-project-2]
+
+
+TRELLO IS YOUR PRODUCTIVITY POWERHOUSE
+
+Stay organized and efficient with Inbox, Boards, and Planner. Every to-do, =
+idea,
+or responsibility =E2=80=94 no matter how small =E2=80=94 finds its place, =
+keeping you at the
+top of your game.
+
+Inbox: When it's on your mind, it goes in your Inbox. Capture your to-dos f=
+rom
+anywhere, anytime.
+
+Boards: Your to-do list may be long, but it can be manageable! Keep tabs on
+everything from "to-dos to tackle" to "mission accomplished!"
+
+Planner: Drag, drop, get it done. Schedule your top to-dos and make time fo=
+r
+what truly matters.
+
+---------------------------------------------------------------------------=
+-----
+
+Privacy Policy
+[https://www.atlassian.com/legal/privacy-policy?utm_source=3D-email&utm_med=
+ium=3Demail&utm_campaign=3D]=C2=A0=C2=A0=C2=A0
+=E2=80=A2 =C2=A0=C2=A0=C2=A0Contact us
+[https://www.atlassian.com/company/contact?utm_source=3D-email&utm_medium=
+=3Demail&utm_campaign=3D]=C2=A0=C2=A0=C2=A0
+=E2=80=A2 =C2=A0=C2=A0=C2=A0Read our blog
+[https://www.atlassian.com/blog?utm_source=3D-email&utm_medium=3Demail&utm_=
+campaign=3D]
+
+Copyright 2026 Atlassian Pty Ltd. All rights reserved.
+
+341 George Street, Sydney, NSW, 2000, Australia
+
+[https://post-office-rml-frontend.prod-east.frontend.public.atl-paas.net/as=
+sets/facebook.f7950e4d.png]https://www.facebook.com/Atlassian=C2=A0=C2=A0=
+=C2=A0[https://post-office-rml-frontend.prod-east.frontend.public.atl-paas.=
+net/assets/linkedIn.aa609b76.png]https://www.linkedin.com/company/atlassian=
+=C2=A0=C2=A0=C2=A0[https://post-office-rml-frontend.prod-east.frontend.publ=
+ic.atl-paas.net/assets/x.4c7cd0bd.png]https://x.com/Atlassian
+
+Atlassian
+[https://post-office-rml-frontend.prod-east.frontend.public.atl-paas.net/as=
+sets/atlassianLogo.e7a650ca.png]http://www.atlassian.com?utm_source=3D-emai=
+l&utm_medium=3Demail&utm_campaign=3D
+
+Unsubscribe from these emails
+[https://track.atlassian.com/tracking/dc213675-d278-4fe5-b598-62cd49658922?=
+m=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0cmlnZ2VySWQiOiJhcmk6Y2xvdWQ6cG=
+9zdC1vZmZpY2U6OnRyaWdnZXIvdHJlbGxvLWVsZWN0cmljLWludml0ZS1ib2FyZC1tb2Rlcm5pe=
+mVkLXBwLzA3YmM3OTUyLTQyZTMtNDIxZS1hNTc3LTdiOGE3NjcwNGM5NSIsIm1lc3NhZ2VUZW1w=
+bGF0ZUlkIjoidHJlbGxvLWVsZWN0cmljLWludml0ZS1ib2FyZC1tb2Rlcm5pemVkLXBwIiwicmV=
+jaXBpZW50Ijp7InR5cGUiOiJBY2NvdW50SWQiLCJ1c2VyQXJpIjoiYXJpOmNsb3VkOmlkZW50aX=
+R5Ojp1c2VyLzcxMjAyMDo4NTgxZjRlMy0zMGFmLTRjZjEtYThmZS0xZTllM2JlZTVkMzcifSwiZ=
+W50aXR5Ijp7ImNvbnRhaW5lcklkIjoiYXJpOmNsb3VkOnRyZWxsbzo6Ym9hcmQvd29ya3NwYWNl=
+LzY1MWFmOWQxMWUwYmJjMDg3MjU5ZDVhZS82YjAwYTc5YzJkNjcyZDJkZjVmMjkyYWEiLCJ3b3J=
+rc3BhY2VJZCI6ImFyaTpjbG91ZDp0cmVsbG86OndvcmtzcGFjZS82NTFhZjlkMTFlMGJiYzA4Nz=
+I1OWQ1YWUifSwiaWF0IjoxNzk1MjA1MTExfQ.pgLMkOGXh_yxjr6N-r2JZ3PhjUjdqP8jARRirj=
+KXv0g&j=3D1]
+--enmime-6bad4f2b-0df2-4f32-af13-d20142ed0a09
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+
+<!DOCTYPE html>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:#F7F8F=
+9;width:100%" data-testid=3D"outer-table" role=3D"presentation"><tbody><tr>=
+<td style=3D"padding:0 40px"><table style=3D"width:560px;margin:40px auto;p=
+adding:42px;background-color:#ffffff;color:#172b4d;font-family:SF Pro, -app=
+le-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Oxygen, Ubuntu,=
+ Droid Sans, Helvetica Neue, sans-serif;font-size:14px;font-style:normal;fo=
+nt-weight:400;line-height:1.42857142857143;letter-spacing:-.005em;text-deco=
+ration-skip:ink;text-align:initial;box-sizing:border-box" cellpadding=3D"0"=
+ cellspacing=3D"0" data-testid=3D"inner-table" role=3D"presentation"><tbody=
+><tr><td><div style=3D"padding:20px 0 45px 0;vertical-align:top;text-align:=
+center"><a href=3D"https://track.atlassian.com/tracking/f83b2685-44b6-48ff-=
+b99b-e95b2fb0b989?m=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0cmlnZ2VySWQi=
+OiJhcmk6Y2xvdWQ6cG9zdC1vZmZpY2U6OnRyaWdnZXIvdHJlbGxvLWVsZWN0cmljLWludml0ZS1=
+ib2FyZC1tb2Rlcm5pemVkLXBwLzA3YmM3OTUyLTQyZTMtNDIxZS1hNTc3LTdiOGE3NjcwNGM5NS=
+IsIm1lc3NhZ2VUZW1wbGF0ZUlkIjoidHJlbGxvLWVsZWN0cmljLWludml0ZS1ib2FyZC1tb2Rlc=
+m5pemVkLXBwIiwicmVjaXBpZW50Ijp7InR5cGUiOiJBY2NvdW50SWQiLCJ1c2VyQXJpIjoiYXJp=
+OmNsb3VkOmlkZW50aXR5Ojp1c2VyLzcxMjAyMDo4NTgxZjRlMy0zMGFmLTRjZjEtYThmZS0xZTl=
+lM2JlZTVkMzcifSwiZW50aXR5Ijp7ImNvbnRhaW5lcklkIjoiYXJpOmNsb3VkOnRyZWxsbzo6Ym=
+9hcmQvd29ya3NwYWNlLzY1MWFmOWQxMWUwYmJjMDg3MjU5ZDVhZS82YjAwYTc5YzJkNjcyZDJkZ=
+jVmMjkyYWEiLCJ3b3Jrc3BhY2VJZCI6ImFyaTpjbG91ZDp0cmVsbG86OndvcmtzcGFjZS82NTFh=
+ZjlkMTFlMGJiYzA4NzI1OWQ1YWUifSwiaWF0IjoxNzk1MjA1MTExfQ.pgLMkOGXh_yxjr6N-r2J=
+Z3PhjUjdqP8jARRirjKXv0g&j=3D1" style=3D"text-decoration:none"><img src=3D"h=
+ttps://trello.com/images/logo-new-sm-2x.png" alt=3D"Trello logo" height=3D"=
+32px"></a></div><h2 style=3D"font-size:28px;font-style:normal;font-weight:7=
+00;letter-spacing:-0.5px;line-height:33px;margin:20px 0 16px">Elijah Standa=
+rd, ezs0109@auburn.edu invited you to their board ML project 2</h2><p style=
+=3D"line-height:21px">Join them on Trello to capture, organize, and tackle =
+your to-dos from anywhere.</p><p style=3D"margin:24px 0;line-height:32px"><=
+a href=3D"https://trello.com/confirm?confirmationToken=3D&amp;idMember=3D68=
+63ee045f48faadb78f3baa&amp;returnUrl=3D%2Fb%2Fc6fqK28T%2Fml-project-2" targ=
+et=3D"_blank" rel=3D"noopener noreferrer" aria-label=3D"Go to board" style=
+=3D"box-sizing:border-box;border-radius:3px;border-width:0;display:inline-b=
+lock;font-style:normal;font-size:inherit;height:2.28571429em;line-height:2.=
+28571429em;margin:0;padding:0 12px;text-align:center;user-select:none;verti=
+cal-align:middle;white-space:nowrap;text-decoration:none;border:none;backgr=
+ound:#0C66E4;color:#fff">Go to board</a></p><div style=3D"line-height:21px;=
+margin:0;margin-top:24px"><h3 style=3D"font-size:16px;font-weight:600;margi=
+n:0 0 12px 0;color:#172B4D">Trello is your productivity powerhouse</h3><p s=
+tyle=3D"margin:0 0 12px 0">Stay organized and efficient with Inbox, Boards,=
+ and Planner. Every to-do, idea, or responsibility =E2=80=94 no matter how =
+small =E2=80=94 finds its place, keeping you at the top of your game.</p><p=
+ style=3D"margin:0 0 12px 0">Inbox: When it&#x27;s on your mind, it goes in=
+ your Inbox. Capture your to-dos from anywhere, anytime.</p><p style=3D"mar=
+gin:0 0 12px 0">Boards: Your to-do list may be long, but it can be manageab=
+le! Keep tabs on everything from &quot;to-dos to tackle&quot; to &quot;miss=
+ion accomplished!&quot;</p><p style=3D"margin:0 0 12px 0">Planner: Drag, dr=
+op, get it done. Schedule your top to-dos and make time for what truly matt=
+ers.</p></div><hr role=3D"presentation" style=3D"border:none;border-bottom:=
+1px solid #444;margin:2em 0"><div style=3D"color:#707070;font-size:13px;lin=
+e-height:19px;text-align:center"><p style=3D"margin-top:16px"><a style=3D"t=
+ext-decoration:none" href=3D"https://www.atlassian.com/legal/privacy-policy=
+?utm_source=3D-email&amp;utm_medium=3Demail&amp;utm_campaign=3D">Privacy Po=
+licy</a>=C2=A0=C2=A0=C2=A0<span> =E2=80=A2 </span>=C2=A0=C2=A0=C2=A0<a styl=
+e=3D"text-decoration:none" href=3D"https://www.atlassian.com/company/contac=
+t?utm_source=3D-email&amp;utm_medium=3Demail&amp;utm_campaign=3D">Contact u=
+s</a>=C2=A0=C2=A0=C2=A0<span> =E2=80=A2 </span>=C2=A0=C2=A0=C2=A0<a style=
+=3D"text-decoration:none" href=3D"https://www.atlassian.com/blog?utm_source=
+=3D-email&amp;utm_medium=3Demail&amp;utm_campaign=3D">Read our blog</a></p>=
+<p style=3D"margin-top:16px">Copyright 2026 Atlassian Pty Ltd. All rights r=
+eserved. </p><p style=3D"margin-top:16px">341 George Street, Sydney, NSW, 2=
+000, Australia</p><p style=3D"margin-top:16px"><a style=3D"text-decoration:=
+none" href=3D"https://www.facebook.com/Atlassian" aria-label=3D"Facebook"><=
+img src=3D"https://post-office-rml-frontend.prod-east.frontend.public.atl-p=
+aas.net/assets/facebook.f7950e4d.png" alt title=3D"Facebook" style=3D"line-=
+height:0px;outline:0;padding:0;border:0;width:auto;vertical-align:middle" h=
+eight=3D"24"></a>=C2=A0=C2=A0=C2=A0<a style=3D"text-decoration:none" href=
+=3D"https://www.linkedin.com/company/atlassian" aria-label=3D"LinkedIn"><im=
+g src=3D"https://post-office-rml-frontend.prod-east.frontend.public.atl-paa=
+s.net/assets/linkedIn.aa609b76.png" alt title=3D"LinkedIn" style=3D"line-he=
+ight:0px;outline:0;padding:0;border:0;width:auto;vertical-align:middle" hei=
+ght=3D"24"></a>=C2=A0=C2=A0=C2=A0<a style=3D"text-decoration:none" href=3D"=
+https://x.com/Atlassian" aria-label=3D"X"><img src=3D"https://post-office-r=
+ml-frontend.prod-east.frontend.public.atl-paas.net/assets/x.4c7cd0bd.png" a=
+lt title=3D"X" style=3D"line-height:0px;outline:0;padding:0;border:0;width:=
+auto;vertical-align:middle" height=3D"24"></a></p><a style=3D"text-decorati=
+on:none" href=3D"http://www.atlassian.com?utm_source=3D-email&amp;utm_mediu=
+m=3Demail&amp;utm_campaign=3D"><img src=3D"https://post-office-rml-frontend=
+.prod-east.frontend.public.atl-paas.net/assets/atlassianLogo.e7a650ca.png" =
+alt=3D"Atlassian" height=3D"24px" style=3D"opacity:1"></a></div><p style=3D=
+"text-align:center"><a href=3D"https://track.atlassian.com/tracking/dc21367=
+5-d278-4fe5-b598-62cd49658922?m=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0=
+cmlnZ2VySWQiOiJhcmk6Y2xvdWQ6cG9zdC1vZmZpY2U6OnRyaWdnZXIvdHJlbGxvLWVsZWN0cml=
+jLWludml0ZS1ib2FyZC1tb2Rlcm5pemVkLXBwLzA3YmM3OTUyLTQyZTMtNDIxZS1hNTc3LTdiOG=
+E3NjcwNGM5NSIsIm1lc3NhZ2VUZW1wbGF0ZUlkIjoidHJlbGxvLWVsZWN0cmljLWludml0ZS1ib=
+2FyZC1tb2Rlcm5pemVkLXBwIiwicmVjaXBpZW50Ijp7InR5cGUiOiJBY2NvdW50SWQiLCJ1c2Vy=
+QXJpIjoiYXJpOmNsb3VkOmlkZW50aXR5Ojp1c2VyLzcxMjAyMDo4NTgxZjRlMy0zMGFmLTRjZjE=
+tYThmZS0xZTllM2JlZTVkMzcifSwiZW50aXR5Ijp7ImNvbnRhaW5lcklkIjoiYXJpOmNsb3VkOn=
+RyZWxsbzo6Ym9hcmQvd29ya3NwYWNlLzY1MWFmOWQxMWUwYmJjMDg3MjU5ZDVhZS82YjAwYTc5Y=
+zJkNjcyZDJkZjVmMjkyYWEiLCJ3b3Jrc3BhY2VJZCI6ImFyaTpjbG91ZDp0cmVsbG86Ondvcmtz=
+cGFjZS82NTFhZjlkMTFlMGJiYzA4NzI1OWQ1YWUifSwiaWF0IjoxNzk1MjA1MTExfQ.pgLMkOGX=
+h_yxjr6N-r2JZ3PhjUjdqP8jARRirjKXv0g&j=3D1" style=3D"text-decoration:none">U=
+nsubscribe from these emails</a></p></td></tr></tbody></table></td></tr></t=
+body></table><img alt=3D"" src=3D"https://usw2-track.atlassian.com/CI0/0101=
+01a1fa901fc3-7bbaf527-ff05-4d35-b9e6-c21e785f415e-000000/PVsP_69yvRQrdP1pVB=
+NeYlIuRtXwFI6PDbdaI8TYmbU=3D452" style=3D"display: none; width: 1px; height=
+: 1px;">
+
+--enmime-6bad4f2b-0df2-4f32-af13-d20142ed0a09--
