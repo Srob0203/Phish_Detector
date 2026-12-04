@@ -8,6 +8,10 @@ h1 {
     color: #222;
 }
 
+.input-group {
+    margin-bottom: 12px;
+}
+
 textarea {
     width: 80%;
     height: 250px;
@@ -24,8 +28,59 @@ button {
     cursor: pointer;
 }
 
+button:hover {
+    background-color: #555;
+}
+
 #results {
     margin-top: 25px;
     padding: 15px;
     background-color: white;
+    max-width: 80%;
+}
+
+.summary {
+    font-size: 1.1em;
+    margin-bottom: 16px;
+}
+
+.check-card {
+    border-top: 1px solid #e0e0e0;
+    padding: 10px 0;
+}
+
+.check-header {
+    margin-bottom: 6px;
+}
+
+.check-card ul {
+    margin: 4px 0 0 20px;
+    padding: 0;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    color: white;
+    margin-right: 6px;
+}
+
+.level-ok, .level-low {
+    background-color: #2e7d32;
+}
+
+.level-medium {
+    background-color: #ed6c02;
+}
+
+.level-high {
+    background-color: #d32f2f;
+}
+
+.error {
+    color: #d32f2f;
+    font-weight: bold;
 }

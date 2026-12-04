@@ -1,0 +1,5 @@
+# Web interface
+flask
+
+# Optional: only needed to read Outlook .msg files (.eml works with the standard library alone)
+extract-msg

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="utf-8">
     <title>Phishing Detector</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -9,9 +10,14 @@
 
     <h1>Phishing Email Detector</h1>
 
-    <p>Paste an email below to analyze it.</p>
+    <p>Upload an email file (.eml or .msg) or paste raw email contents below to analyze it.</p>
 
-    <textarea id="emailInput" placeholder="Paste raw email contents here (.eml files only)..."></textarea>
+    <div class="input-group">
+        <label for="emailFile">Upload email file (.eml, .msg):</label>
+        <input type="file" id="emailFile" accept=".eml,.msg">
+    </div>
+
+    <textarea id="emailInput" placeholder="Or paste raw email contents here (.eml)..."></textarea>
 
     <button onclick="analyzeEmail()">Analyze Email</button>
 
