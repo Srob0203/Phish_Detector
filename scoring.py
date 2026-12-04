@@ -5,6 +5,7 @@ from return_path_det import check_return_path
 from sensitive_info_det import check_sensitive_info
 from suspicious_address_det import check_suspicious_address
 from urgency_det import check_urgency
+from link_comparator import email_comparator
 
 
 def _run_urgency(msg):
@@ -41,6 +42,7 @@ DETECTORS = [
     check_sensitive_info,
     _run_urgency,
     _run_reply_to,
+    email_comparator
 ]
 
 SEVERITY_POINTS = {"none": 0, "low": 10, "medium": 20, "high": 40}
