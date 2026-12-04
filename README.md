@@ -16,6 +16,7 @@ Python-based scanner that takes in an email and determines the likelihood of it 
 - **Requesting Sensitive Information** (`sensitive_info_det.py`): detects requests for passwords, card/bank details, SSN, one-time codes, etc.
 - **Sense of Urgency / Threat** (`urgency_det.py`): scans subject and body for urgent/threatening phishing language.
 - **Reply-To Address** (`reply_to_det.py`): detects when `Reply-To` domain differs from `From` domain.
+- **HTML Anchor** (`link_comparator_det.py`): detects when a text is embedded with a link and the text does not match the link.
 
 `scoring.py` runs all checks and combines them into an overall likelihood (`Low`, `Medium`, or `High`) with a 0–100 score and per-check reasons.
 

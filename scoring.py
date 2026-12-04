@@ -5,7 +5,7 @@ from return_path_det import check_return_path
 from sensitive_info_det import check_sensitive_info
 from suspicious_address_det import check_suspicious_address
 from urgency_det import check_urgency
-from link_comparator import email_comparator
+from link_comparator_det import email_comparator
 
 
 def _run_urgency(msg):

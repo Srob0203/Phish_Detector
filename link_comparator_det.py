@@ -18,7 +18,7 @@ def email_comparator(email_name):
 
     if not html_content:
         return make_result(
-            "HTML anchor",
+            "HTML Anchor",
             "low",
             ["No HTML content found."]
         )
@@ -95,7 +95,7 @@ def email_comparator(email_name):
 
     # Return the results found
     return make_result(
-        "HTML anchor",
+        "HTML Anchor",
         severity,
         reasons
     )
